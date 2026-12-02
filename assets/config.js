@@ -8,6 +8,6 @@
 // Leave it empty and the forms still work for filling in and copying answers,
 // but the "Send my answers" button will say the form isn't connected yet.
 window.INTAKE_CONFIG = {
-  web3formsKey: "",
+  web3formsKey: "d441ad0d-e1a2-4117-9dcd-f36aa8b1e9bc",
   ownerName: "Drew"
 };

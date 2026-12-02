@@ -6,13 +6,13 @@ Live forms:
 
 | Client | Link |
 | --- | --- |
-| Mile High Firewood + Blue Oso Tree Service | `https://andrewmbales.github.io/client-intake/mile-high-blue-oso/` |
+| Mile High Firewood + Blue Oso Tree Service | `https://drewsjarrett95.github.io/client-intake/mile-high-blue-oso/` |
 
 ## One-time setup
 
 1. **Get a Web3Forms access key.** Go to web3forms.com, enter the email address where answers should arrive, and copy the key it emails you.
 2. **Paste the key into `assets/config.js`** as `web3formsKey`. The key is meant to sit in public page code: it only lets someone send email *to you*, never read anything. Until the key is set, the Send button tells the client the form isn't connected and offers Copy my answers instead.
-3. **Turn on GitHub Pages.** In the repo, go to Settings → Pages → Build and deployment, choose "Deploy from a branch", pick `main` and `/ (root)`, and save. The site appears at `https://andrewmbales.github.io/client-intake/` within a minute or two.
+3. **Turn on GitHub Pages.** In the repo, go to Settings → Pages → Build and deployment, choose "Deploy from a branch", pick `main` and `/ (root)`, and save. The site appears at `https://drewsjarrett95.github.io/client-intake/` within a minute or two.
 
 ## Adding a form for a new client
 
